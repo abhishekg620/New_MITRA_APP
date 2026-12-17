@@ -1,0 +1,13 @@
+.git
+.env
+.venv
+venv
+node_modules
+__pycache__
+*.py[cod]
+assistant/.env
+assistant/data/
+assistant/__pycache__/
+assistant/*.sqlite3
+assistant/*.sqlite3-shm
+assistant/*.sqlite3-wal

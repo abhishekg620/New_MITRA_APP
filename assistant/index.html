@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4f8">
+  <meta name="description" content="Mitra AI — aapka personal AI workspace, robo pet, voice aur gesture controls ke saath.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/mitra.svg" type="image/svg+xml">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Mitra AI — Personal Workspace</title>
+  <link rel="stylesheet" href="/Style.css">
+  <script src="/app.js" defer></script>
+  <script src="/saas-ui.js" defer></script>
+</head>
+<body>
+  <main id="public-landing" class="public-site">
+    <header class="public-nav">
+      <a class="brand" href="#top" aria-label="Mitra home">
+        <span class="brand-mark"><span>m</span></span>
+        <span><b>Mitra</b><small>AI WORKSPACE</small></span>
+      </a>
+      <nav aria-label="Public navigation">
+        <a href="#public-features">Features</a>
+        <a href="#public-how">How it works</a>
+        <a href="#public-plans">Plans</a>
+      </nav>
+      <div class="public-actions">
+        <button id="public-login" class="text-button" type="button">Sign in</button>
+        <button id="public-signup" class="primary-button" type="button">Get started</button>
+      </div>
+    </header>
+
+    <section id="top" class="public-hero">
+      <div class="public-hero-copy">
+        <span class="eyebrow"><i></i> YOUR PERSONAL AI WORKSPACE</span>
+        <h1>Make room for<br><span>better thinking.</span></h1>
+        <p>Chat with AI, build custom assistants, and review your work in one calm, private workspace—with voice and gesture controls when you want them.</p>
+        <div class="public-hero-actions">
+          <button id="public-chat" class="primary-button" type="button">Start a chat <span>→</span></button>
+          <a class="secondary-button" href="#public-features">Explore features</a>
+        </div>
+        <small class="public-note">Free to start · Sign in only when you’re ready to chat</small>
+      </div>
+      <div class="public-preview" aria-label="Mitra workspace preview">
+        <div class="preview-topbar"><span class="preview-brand"><i>m</i> Mitra</span><span class="preview-badge"><i></i> AI workspace</span></div>
+        <div class="preview-rail"><span>✦</span><span>▦</span><span>◈</span><span>⚙</span></div>
+        <div class="preview-content">
+          <span class="eyebrow">A LITTLE MORE CLARITY</span>
+          <h2>Your ideas,<br>with room to grow.</h2>
+          <div class="preview-orb"><span></span></div>
+          <div class="preview-chips"><span>✧ Ask anything</span><span>◈ Build an assistant</span><span>♫ Use your voice</span></div>
+          <button id="preview-chat" class="preview-composer" type="button"><span>Start a private conversation…</span><b>↑</b></button>
+          <small>Preview · Sign in to start chatting</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="public-features" class="public-section">
+      <div class="public-section-heading"><span class="eyebrow">ONE WORKSPACE, MANY WAYS TO THINK</span><h2>Tools that stay out of your way.</h2><p>Start with a chat. Add the tools you need as your work grows.</p></div>
+      <div class="public-feature-grid">
+        <article class="public-feature"><span class="feature-icon">✦</span><h3>AI chat</h3><p>Stream answers, work with files, and keep useful conversations together.</p></article>
+        <article class="public-feature"><span class="feature-icon">◈</span><h3>Custom assistants</h3><p>Give an assistant its own instructions and reference documents.</p></article>
+        <article class="public-feature"><span class="feature-icon">✓</span><h3>Work review</h3><p>Share your draft or answer and ask Mitra to point out what needs a second look.</p></article>
+        <article class="public-feature"><span class="feature-icon">♫</span><h3>Voice and gestures</h3><p>Use browser voice controls or optional on-device hand gestures.</p></article>
+        <article class="public-feature"><span class="feature-icon">⌁</span><h3>Usage clarity</h3><p>See message and token use, plan limits, and estimated AI costs.</p></article>
+        <article class="public-feature"><span class="feature-icon">⌘</span><h3>Your AI key</h3><p>Connect your own provider key; it is encrypted before it is saved.</p></article>
+      </div>
+    </section>
+
+    <section id="public-how" class="public-how">
+      <div><span class="eyebrow">GET STARTED IN MINUTES</span><h2>A workspace that grows with you.</h2></div>
+      <ol><li><b>01</b><span><strong>Create your account</strong><small>Your chats and settings stay with your account.</small></span></li><li><b>02</b><span><strong>Ask your first question</strong><small>Start with Mitra, then choose a model or assistant.</small></span></li><li><b>03</b><span><strong>Make it yours</strong><small>Add documents, voice controls, or a custom assistant when you need them.</small></span></li></ol>
+    </section>
+
+    <section id="public-plans" class="public-section public-pricing">
+      <div class="public-section-heading"><span class="eyebrow">SIMPLE PLANS</span><h2>Start free. Upgrade when it fits.</h2><p>Plan names, prices, and usage limits are loaded from the workspace configuration.</p></div>
+      <div id="public-plan-list" class="public-plan-grid"><p class="public-plans-loading">Plans load ho rahe hain…</p></div>
+    </section>
+
+    <footer class="public-footer"><a class="brand" href="#top"><span class="brand-mark"><span>m</span></span><span><b>Mitra</b><small>AI WORKSPACE</small></span></a><span>Private by account · Voice and camera stay under your control</span><button id="public-footer-chat" class="text-button" type="button">Try Mitra →</button></footer>
+  </main>
+
+  <div id="application" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="/" aria-label="Mitra home">
+        <span class="brand-mark"><span>m</span></span>
+        <span><b>Mitra</b><small>AI WORKSPACE</small></span>
+      </a>
+      <button id="new-chat" class="new-chat"><span>＋</span> Nayi chat <kbd>Ctrl K</kbd></button>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <p class="nav-label">WORKSPACE</p>
+        <button class="nav-item active" data-page="chat"><span class="nav-icon">✦</span> AI Chat</button>
+        <button class="nav-item" data-page="dashboard"><span class="nav-icon">▦</span> Dashboard</button>
+        <button class="nav-item" data-page="assistants"><span class="nav-icon">◈</span> My AI Assistants</button>
+        <button class="nav-item" data-page="reminders"><span class="nav-icon">◷</span> Reminders <span id="reminder-count" class="nav-count">0</span></button>
+        <p class="nav-label nav-gap">ACCOUNT</p>
+        <button class="nav-item" data-page="usage"><span class="nav-icon">⌁</span> Usage &amp; costs</button>
+        <button class="nav-item" data-page="billing"><span class="nav-icon">▤</span> Plans &amp; billing</button>
+        <button class="nav-item" data-page="keys"><span class="nav-icon">⌘</span> API key</button>
+        <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span> Settings</button>
+        <button class="nav-item admin-nav hidden" data-page="admin"><span class="nav-icon">⬡</span> Admin</button>
+      </nav>
+      <div class="sidebar-history">
+        <div class="history-heading"><span>RECENT CHATS</span><button id="refresh-chats" title="Refresh chats" aria-label="Refresh chats">↻</button></div>
+        <label class="history-search"><span>⌕</span><input id="history-search" type="search" placeholder="Chats search karein" autocomplete="off"></label>
+        <div id="conversation-list" class="conversation-list"><p class="muted mini">Aapki chats yahan dikhenge.</p></div>
+      </div>
+      <div class="sidebar-profile">
+        <span id="user-avatar" class="profile-avatar">M</span>
+        <span class="profile-copy"><b id="user-email">Guest</b><small id="user-plan">Free plan</small></span>
+        <button id="profile-menu" class="icon-button" aria-label="Profile options">•••</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="top-left"><button id="mobile-menu" class="icon-button menu-button" aria-label="Menu kholein">☰</button><span class="crumb">Mitra <i>/</i> <b id="page-title">AI Chat</b></span></div>
+        <div class="top-actions">
+          <span id="header-plan" class="plan-pill"><i></i> Free plan</span>
+          <button class="connect-pill" data-page="keys"><span class="connect-plus">＋</span><span id="connect-label">Connect API key</span></button>
+          <button id="alerts-button" class="icon-button alert-button" title="Browser alerts chalu karein">♧</button>
+        </div>
+      </header>
+
+      <div id="notice" class="toast" role="status" aria-live="polite"></div>
+      <div class="content-area">
+        <section id="page-chat" class="page active-page">
+          <section id="chat-panel" class="chat-stage">
+            <div class="stage-heading">
+              <span class="eyebrow"><i class="pulse-dot"></i> AAPKA AI WORKSPACE</span>
+              <h1>AI powers <span>your next idea.</span></h1>
+              <p>Sochiye, poochhiye, aur apna kaam aage badhaiye.</p>
+              <div class="model-control"><span class="model-spark">✦</span><label for="model-select">Model</label><select id="model-select" aria-label="AI model select karein"><option value="gpt-4o-mini">GPT-4o mini</option></select><span class="model-chevron">⌄</span></div>
+            </div>
+            <div class="orb-scene" aria-hidden="true"><div class="orb-halo"></div><div class="hero-orb"><span class="orb-glint"></span><span class="orb-shine"></span><span class="orb-core"></span></div><div class="orb-reflection"></div><span class="orb-sparkle sparkle-one">✧</span><span class="orb-sparkle sparkle-two">✦</span></div>
+            <div class="suggestion-row" aria-label="Suggested prompts">
+              <button class="suggestion" data-prompt="Aaj ki important AI news ka short summary do."><span>◌</span> Aaj ki news</button>
+              <button class="suggestion" data-prompt="Mere kaam ki priority list banane mein madad karo."><span>⌁</span> Plan my day</button>
+              <button class="suggestion" data-prompt="Mere idea ko review karo aur practical next steps batao."><span>▧</span> Idea review</button>
+              <button class="suggestion" data-prompt="Mujhe ek naya idea sochne mein help karo."><span>✧</span> Brainstorm</button>
+            </div>
+            <div class="chat-stream-wrap">
+              <div id="messages" class="messages" aria-live="polite" aria-label="Chat messages">
+                <article class="message"><span class="avatar">M</span><div><small>MITRA</small><p>Namaste! Main Mitra hoon. Hindi ya Hinglish mein baat karein, ya apna kaam check karayein.</p></div></article>
+              </div>
+            </div>
+            <div class="composer-shell">
+              <div id="attachment-list" class="attachment-list"></div>
+              <form id="chat-form" class="composer">
+                <textarea id="chat-input" rows="1" maxlength="12000" placeholder="Mitra se kuch bhi poochhein..." autocomplete="off" aria-label="Message likhein"></textarea>
+                <input id="file-input" type="file" accept=".txt,.md,.csv,.pdf,.docx,.png,.jpg,.jpeg,.webp" hidden>
+                <div class="composer-tools">
+                  <div class="tool-cluster"><button type="button" id="attach-button" class="composer-tool">↗ <span>Attach</span></button><button type="button" id="deep-think" class="composer-tool">◉ <span>Deep Think</span></button><label class="assistant-picker">Assistant <select id="assistant-select"><option value="">Mitra</option></select></label></div>
+                  <div class="tool-cluster"><label class="voice-option"><input id="speak-toggle" type="checkbox" checked><span>♫</span> Voice</label><button type="button" id="mic-button" class="composer-tool mic-tool" title="Bolne ke liye dabayein">Mic</button><button type="button" id="stop-button" class="stop-button" title="Jawab rokein">■</button><button class="send" id="send-button" type="submit" aria-label="Message bhejein"><span>Send</span> ↑</button></div>
+                </div>
+              </form>
+              <div class="composer-foot"><span id="chat-status" class="status">Mitra ready hai. Aapka message private account mein save hoga.</span><label class="companion-chip"><input id="companion-toggle" type="checkbox"><span>♡ Companion mode</span></label><button id="clear-chat" class="clear-chat" title="Nayi chat shuru karein">↺</button></div>
+              <p id="upload-status" class="upload-status"></p>
+            </div>
+            <p class="stage-privacy">AI kabhi galat ho sakta hai. Zaroori faisle lene se pehle jawab verify karein.</p>
+          </section>
+        </section>
+
+        <section id="page-dashboard" class="page" hidden>
+          <div class="page-intro"><div><span class="eyebrow">YOUR OVERVIEW</span><h1>Namaste, <span id="welcome-name">aap</span></h1><p>Aaj aapka AI workspace kaisa chal raha hai.</p></div><button class="primary-button" data-page="chat">＋ Nayi chat</button></div>
+          <div id="dashboard-cards" class="metric-grid"></div>
+          <div class="dashboard-grid"><article class="surface-card"><div class="card-heading"><div><h2>Recent chats</h2><p>Apni pichhli conversations jaari rakhein.</p></div><button class="text-button" data-page="chat">Sab chats →</button></div><div id="dashboard-recent-chats" class="simple-list"></div></article><article class="surface-card"><div class="card-heading"><div><h2>Your assistants</h2><p>Apne custom AI helpers kholein.</p></div><button class="text-button" data-page="assistants">Manage →</button></div><div id="dashboard-assistants" class="simple-list"></div></article></div>
+        </section>
+
+        <section id="page-assistants" class="page" hidden>
+          <div class="page-intro"><div><span class="eyebrow">MAKE IT YOURS</span><h1>My AI Assistants</h1><p>Custom instructions aur private knowledge ke saath apne helpers banayein.</p></div><button id="assistant-new" class="primary-button">＋ Create assistant</button></div>
+          <div id="assistant-list" class="assistant-grid"></div>
+          <section id="assistant-editor" class="surface-card editor-card hidden">
+            <div class="card-heading"><div><h2 id="assistant-editor-title">Naya assistant</h2><p>Naam, instructions, model aur welcome message set karein.</p></div><button id="assistant-editor-close" class="icon-button">×</button></div>
+            <form id="assistant-form" class="form-grid">
+              <input id="assistant-id" type="hidden"><label>Assistant name<input id="assistant-name" maxlength="80" required placeholder="Jaise: Study Buddy"></label>
+              <label>Short description<input id="assistant-description" maxlength="300" placeholder="Ye assistant kis kaam mein madad karega?"></label>
+              <label>Model<select id="assistant-model"></select></label><label>Temperature <span id="temperature-label">0.7</span><input id="assistant-temperature" type="range" min="0" max="2" step="0.1" value="0.7"></label>
+              <label class="form-wide">Instructions<textarea id="assistant-instructions" rows="5" maxlength="12000" placeholder="Assistant ka role, tone aur rules likhein"></textarea></label>
+              <label class="form-wide">Welcome message<input id="assistant-welcome" maxlength="500" value="Namaste! Main aapki madad ke liye taiyar hoon."></label>
+              <div class="form-wide form-actions"><button class="primary-button" type="submit">Save assistant</button><button id="assistant-test" class="secondary-button" type="button">Chat mein test karein</button></div>
+            </form>
+            <div id="assistant-documents" class="assistant-documents hidden"><div class="card-heading"><div><h3>Knowledge files</h3><p>PDF, DOCX, TXT, CSV ya image add karein. File private rahegi.</p></div><label class="secondary-button upload-label">Upload file<input id="assistant-file-input" type="file" accept=".txt,.md,.csv,.pdf,.docx,.png,.jpg,.jpeg,.webp" hidden></label></div><div id="assistant-file-list" class="simple-list"></div></div>
+            <div id="assistant-publish" class="publish-box hidden"><div><b>Website widget</b><p>Published assistant ko apni website par dikhayein.</p></div><label>Allowed website origins<input id="assistant-origins" placeholder="https://example.com, https://shop.example.com"></label><button id="publish-assistant" class="secondary-button">Publish</button><button id="unpublish-assistant" class="text-button hidden">Unpublish</button><textarea id="embed-code" readonly rows="2" placeholder="Publish karne ke baad embed code yahan aayega"></textarea><button id="copy-embed" class="text-button">Embed code copy karein</button></div>
+          </section>
+        </section>
+
+        <section id="page-usage" class="page" hidden><div class="page-intro"><div><span class="eyebrow">TRACK YOUR AI</span><h1>Usage &amp; costs</h1><p>Is mahine ke messages, tokens aur estimated AI costs.</p></div><button id="usage-refresh" class="secondary-button">↻ Refresh</button></div><div id="usage-cards" class="metric-grid"></div><div class="dashboard-grid"><article class="surface-card"><div class="card-heading"><div><h2>Daily usage</h2><p>Pichhle 30 din</p></div></div><div id="usage-chart" class="usage-chart"></div></article><article class="surface-card"><div class="card-heading"><div><h2>Models</h2><p>Usage by model</p></div></div><div id="usage-models" class="simple-list"></div></article></div></section>
+
+        <section id="page-billing" class="page" hidden><div class="page-intro"><div><span class="eyebrow">YOUR PLAN</span><h1>Plans &amp; billing</h1><p>Apne plan ko manage karein. Payment tabhi verify hoga jab server Razorpay se confirm karega.</p></div><span id="billing-current-plan" class="plan-pill">Free plan</span></div><div id="billing-status" class="inline-notice"></div><div id="plan-grid" class="plan-grid"></div><article class="surface-card"><div class="card-heading"><div><h2>Payment history</h2><p>Verified Razorpay transactions and invoices.</p></div></div><div id="invoice-list" class="simple-list"></div></article></section>
+
+        <section id="page-keys" class="page" hidden><div class="page-intro"><div><span class="eyebrow">PRIVATE AI CONNECTION</span><h1>Connect your API key</h1><p>Key encrypted form mein server par save hoti hai. Ye browser ko wapas nahi bheji jaati.</p></div><span id="key-state" class="plan-pill">Checking</span></div><div class="settings-grid"><article class="surface-card key-card"><span class="feature-icon">⌘</span><h2>OpenAI API key</h2><p>Apni OpenAI key use karein. Isse OpenAI aapke account ko bill karega.</p><form id="key-form"><label>API key<input id="api-key-input" type="password" autocomplete="new-password" minlength="20" maxlength="500" placeholder="sk-…" required></label><div class="form-actions"><button class="primary-button" type="submit">Verify &amp; save</button><button id="remove-key" class="secondary-button" type="button">Remove key</button></div></form><p id="key-note" class="muted"></p></article><article class="surface-card"><span class="feature-icon">✦</span><h2>Platform key</h2><p>Jab BYOK connect na ho, platform ke AI credits use hote hain. Is par plan limits lagu hain.</p><div id="platform-key-state" class="inline-notice">Checking configuration…</div><button class="text-button" data-page="usage">Usage details →</button></article></div></section>
+
+        <section id="page-settings" class="page" hidden><div class="page-intro"><div><span class="eyebrow">PREFERENCES</span><h1>Settings</h1><p>Account aur assistant experience ko manage karein.</p></div></div><div class="settings-grid"><article class="surface-card"><h2>Account</h2><p id="settings-email" class="muted"></p><button id="logout-button" class="secondary-button">Sign out</button></article><article class="surface-card"><h2>Chat preferences</h2><label class="setting-row">Theme<select id="theme-select"><option value="light">Light</option><option value="dark">Dark</option></select></label><label class="setting-row">Voice replies<label class="switch-row"><input id="settings-voice" type="checkbox" checked> On</label></label><label class="setting-row">Browser alerts<button id="alerts-button-secondary" class="secondary-button">Allow alerts</button></label><p class="muted">Voice aur camera sirf aapke controls dabane par chalu hote hain.</p></article><article class="surface-card"><h2>Mitra robo pet</h2><p>Wake word, gesture controls aur kaam review ke liye corner pet use karein.</p><button id="settings-open-pet" class="secondary-button">Robo pet kholein</button></article></div></section>
+
+        <section id="page-reminders" class="page" hidden><div class="page-intro"><div><span class="eyebrow">KEEP ON TRACK</span><h1>Reminders</h1><p>Reminders is browser par save hote hain. Alert ke waqt Mitra ka tab khula rehna chahiye.</p></div><button id="alerts-button-reminders" class="secondary-button">♧ Browser alerts</button></div><div class="settings-grid reminders-layout"><article id="reminders-panel" class="surface-card reminders-card"><form id="reminder-form" class="reminder-form"><label>Task ya reminder<input id="reminder-text" maxlength="160" placeholder="Jaise: Dawa lena, meeting ke liye nikalna" required></label><label>Kis waqt yaad dilau?<input id="reminder-time" type="datetime-local" required></label><button class="primary-button" type="submit">＋ Reminder jodein</button></form><div class="card-heading"><div><h2>Aane wale reminders</h2><p><span id="reminder-list-count">0 items</span></p></div></div><ul id="reminder-list" class="reminder-list"></ul><div id="empty-reminders" class="empty"><span>◷</span><b>Abhi koi reminder nahi</b><small>Upar se apna pehla reminder add karein.</small></div></article><article class="surface-card"><h2>Alerts kaise kaam karte hain</h2><p>Reminder alert ke liye tab khula ho aur browser notifications allow honi chahiye. Local reminders isi device ke browser mein save hote hain.</p></article></div></section>
+
+        <section id="page-admin" class="page" hidden><div class="page-intro"><div><span class="eyebrow">PLATFORM CONTROL</span><h1>Admin dashboard</h1><p>Users, usage, costs aur plan configuration.</p></div><button id="admin-refresh" class="secondary-button">↻ Refresh</button></div><div id="admin-cards" class="metric-grid"></div><div class="dashboard-grid"><article class="surface-card"><div class="card-heading"><div><h2>Users</h2><p>Account status, plans aur roles manage karein.</p></div></div><label class="history-search"><span>⌕</span><input id="admin-user-search" placeholder="Email se search"></label><div id="admin-users" class="admin-table-wrap"></div></article><article class="surface-card"><div class="card-heading"><div><h2>Plans</h2><p>Monthly limits aur prices rupees mein.</p></div></div><div id="admin-plans" class="simple-list"></div></article><article class="surface-card"><div class="card-heading"><div><h2>Models</h2><p>Active AI models aur token rates / million USD.</p></div></div><div id="admin-models" class="simple-list"></div></article><article class="surface-card"><div class="card-heading"><div><h2>Platform controls</h2><p>Spending limit aur integration status.</p></div></div><form id="admin-settings-form" class="inline-form"><label>Monthly platform spending limit (USD)<input id="spending-limit" type="number" min="0" step="1" value="0"></label><label>USD to INR for profit estimate<input id="fx-rate" type="number" min="0" step="0.01" value="0"></label><button class="secondary-button" type="submit">Save controls</button></form><div id="admin-integrations" class="inline-notice"></div></article><article class="surface-card"><div class="card-heading"><div><h2>Popular models</h2><p>Requests and token volume.</p></div></div><div id="admin-top-models" class="simple-list"></div></article><article class="surface-card"><div class="card-heading"><div><h2>Most active users</h2><p>Message volume by account.</p></div></div><div id="admin-active-users" class="simple-list"></div></article><article class="surface-card"><div class="card-heading"><div><h2>Payment history</h2><p>Recent gateway transactions.</p></div></div><div id="admin-payments" class="simple-list"></div></article></div></section>
+      </div>
+      <footer class="app-footer"><span>MITRA AI · PERSONAL WORKSPACE</span><span id="footer-status">Your companion, always nearby.</span></footer>
+    </main>
+  </div>
+
+  <section id="auth-gate" class="auth-gate hidden">
+    <div class="auth-backdrop"><span class="auth-orb auth-orb-a"></span><span class="auth-orb auth-orb-b"></span></div>
+    <form id="auth-form" class="auth-card">
+      <button id="auth-close" class="auth-close" type="button" aria-label="Close sign-in">×</button>
+      <a class="brand auth-brand" href="/"><span class="brand-mark"><span>m</span></span><span><b>Mitra</b><small>AI WORKSPACE</small></span></a>
+      <span class="eyebrow">WELCOME TO YOUR SPACE</span><h1 id="auth-title">Welcome back</h1><p id="auth-description">Sign in to access your unified AI workspace.</p>
+      <label>Email<input id="auth-email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required></label>
+      <label>Password<input id="auth-password" type="password" autocomplete="current-password" minlength="10" maxlength="256" placeholder="Kam se kam 10 characters" required></label>
+      <p id="auth-error" class="auth-error" role="alert"></p><button id="auth-submit" class="auth-submit" type="submit">Sign in <span>→</span></button>
+      <p class="auth-switch"><span id="auth-switch-copy">Naya account hai?</span> <button id="auth-switch" type="button">Sign up</button></p>
+      <small class="auth-privacy">Aapki chats aur files aapke account mein private rehti hain.</small>
+    </form>
+  </section>
+
+  <aside id="pet-widget" class="pet-widget" aria-label="Mitra robot pet">
+    <section id="pet-panel" class="pet-panel hidden" aria-label="Mitra se baat karein">
+      <header class="pet-header"><span class="pet-face" aria-hidden="true"><svg viewBox="0 0 64 64" role="presentation"><path d="M32 7v8M27 7h10"/><rect x="10" y="17" width="44" height="36" rx="13"/><path d="M21 32h.5m21.5 0h.5M25 42q7 6 14 0"/><path d="M5 29v13m54-13v13"/></svg></span><span class="pet-title"><b>Mitra</b><small id="pet-presence">Aapka robo pet</small></span><span id="pet-live-indicator" class="pet-live-indicator" aria-label="Mic band"></span><button type="button" id="pet-close" class="pet-close" aria-label="Pet band karein">−</button></header>
+      <div id="pet-messages" class="pet-messages" aria-live="polite"><p class="pet-bubble pet-bot-message">Namaste! Main yahin hoon. Sawal poochhein, ya apna kaam paste karke check karayein.</p></div>
+      <div class="pet-actions"><button type="button" id="pet-review" class="pet-action">✓ Kaam check</button><button type="button" id="pet-wake-toggle" class="pet-action">Hey Mitra chalu</button><button type="button" id="pet-gesture-toggle" class="pet-action">✋ Gesture mode</button><button type="button" id="install-button" class="pet-action" hidden>Install app</button></div>
+      <div id="gesture-view" class="gesture-view" hidden><video id="gesture-video" muted playsinline aria-label="Gesture camera preview"></video><div><b id="gesture-name">Camera band hai</b><small>Khula haath: pet kholein · Mutthi: band · 👍: jawab bolkar sunaye · ✌️: voice on/off</small></div><button type="button" id="gesture-stop" class="pet-close" aria-label="Gesture mode band karein">×</button></div>
+      <form id="pet-form" class="pet-composer"><button type="button" id="pet-mic" class="pet-mic" title="Bolkar sawal poochhein" aria-label="Bolkar sawal poochhein">♫</button><input id="pet-input" maxlength="4000" placeholder="Mitra se kuch poochhein..." autocomplete="off" aria-label="Mitra ko message"><button class="pet-send" id="pet-send" type="submit" aria-label="Message bhejein">↑</button></form>
+      <p id="pet-status" class="pet-status" role="status">Mic/camera sirf aapke button dabane par chalu hote hain.</p><small class="pet-privacy">Voice recognition browser ki service use kar sakti hai. Camera gestures device par process hote hain; camera frame upload nahi hota. Kaam check ke liye text paste karein—Mitra dusri apps ko nahi dekhta.</small>
+    </section>
+    <button type="button" id="pet-toggle" class="pet-launch" aria-label="Mitra robo pet kholein" aria-expanded="false"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7v8M27 7h10"/><rect x="10" y="17" width="44" height="36" rx="13"/><path d="M21 32h.5m21.5 0h.5M25 42q7 6 14 0"/><path d="M5 29v13m54-13v13"/></svg><span id="pet-live-dot" class="pet-live-dot" hidden></span></button>
+  </aside>
+</body>
+</html>

@@ -1,0 +1,1 @@
+"""Mitra personal assistant application."""

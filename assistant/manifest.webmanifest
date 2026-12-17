@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Mitra AI Workspace",
+  "short_name": "Mitra",
+  "description": "AI chat, voice and gesture controls, custom assistants, and a friendly robot pet.",
+  "lang": "hi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f4f8",
+  "theme_color": "#f8f4f8",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "/mitra.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/mitra.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

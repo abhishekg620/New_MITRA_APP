@@ -1,0 +1,35 @@
+(() => {
+  "use strict";
+  const script = document.currentScript;
+  const assistantId = script?.dataset.assistant;
+  if (!script || !assistantId || document.querySelector(`[data-mitra-widget="${CSS.escape(assistantId)}"]`)) return;
+  const base = new URL(script.src).origin;
+  const link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = `${base}/embed.css`;
+  document.head.append(link);
+  const root = document.createElement("div");
+  root.className = "mitra-widget-root";
+  root.dataset.mitraWidget = assistantId;
+  const frame = document.createElement("iframe");
+  frame.className = "mitra-widget-frame";
+  frame.title = "Mitra AI assistant";
+  frame.loading = "lazy";
+  frame.referrerPolicy = "strict-origin-when-cross-origin";
+  frame.setAttribute("sandbox", "allow-scripts allow-forms allow-same-origin");
+  frame.src = `${base}/embed/${encodeURIComponent(assistantId)}?origin=${encodeURIComponent(location.origin)}`;
+  const toggle = document.createElement("button");
+  toggle.className = "mitra-widget-toggle";
+  toggle.type = "button";
+  toggle.setAttribute("aria-label", "Mitra AI assistant kholein");
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.innerHTML = '<span class="mitra-widget-spark">✦</span><span class="mitra-widget-face">⌁</span>';
+  toggle.addEventListener("click", () => {
+    const open = root.classList.toggle("is-open");
+    frame.classList.toggle("is-visible", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Mitra AI assistant band karein" : "Mitra AI assistant kholein");
+  });
+  root.append(frame, toggle);
+  document.body.append(root);
+})();

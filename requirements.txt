@@ -1,0 +1,4 @@
+gunicorn==27.0.1
+cryptography==51.0.1
+pypdf==7.4.0
+python-docx==1.2.0
